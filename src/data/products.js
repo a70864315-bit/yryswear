@@ -1,6 +1,6 @@
 export function imgUrl(img) {
   if (!img) return null;
-  if (img.startsWith('/')) return img;
+  if (img.startsWith('/')) return import.meta.env.BASE_URL + img.slice(1);
   return `https://images.unsplash.com/photo-${img}?auto=format&fit=crop&w=900&q=75`;
 }
 

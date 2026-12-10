@@ -23,7 +23,7 @@ export default function Header() {
   return (
     <>
       <header className="header">
-        <Link to="/" className="logo" onClick={closeMenu}><img src="/logo-mark.svg" alt="" />Yrys<span>Wear</span></Link>
+        <Link to="/" className="logo" onClick={closeMenu}><img src={import.meta.env.BASE_URL + 'logo-mark.svg'} alt="" />Yrys<span>Wear</span></Link>
 
         <nav className={menuOpen ? 'nav open' : 'nav'} onClick={closeMenu}>
           <Link to="/">Башкы бет</Link>

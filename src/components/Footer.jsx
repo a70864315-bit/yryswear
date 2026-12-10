@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="foot-grid">
         <div>
-          <Link to="/" className="logo"><img src="/logo-mark.svg" alt="" />Yrys<span>Wear</span></Link>
+          <Link to="/" className="logo"><img src={import.meta.env.BASE_URL + 'logo-mark.svg'} alt="" />Yrys<span>Wear</span></Link>
           <p>Эркектер үчүн сапаттуу, ыңгайлуу жана заманбап кийимдер дүкөнү.</p>
           <p className="muted">{SHOP.address}<br />{SHOP.hours}</p>
         </div>
