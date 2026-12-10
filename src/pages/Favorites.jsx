@@ -2,9 +2,10 @@ import { Link } from 'react-router-dom';
 import { findProduct } from '../data/products';
 import { useStore } from '../context/StoreContext';
 import ProductCard from '../components/ProductCard';
-import { Title } from '../components/Extras';
+import { Title, useTitle } from '../components/Extras';
 
 export default function Favorites() {
+  useTitle('Избранное');
   const { favs } = useStore();
   const list = favs.map(id => findProduct(id));
 

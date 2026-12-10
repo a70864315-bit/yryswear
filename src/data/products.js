@@ -6,8 +6,8 @@ export function imgUrl(img) {
 
 export const CATS = {
   sport:  { name: 'Спорттук кийимдер',   img: '/images/hudi-dvoyka.jpg' },
-  namaz:  { name: 'Намаз үчүн кийимдер', img: '1519817650390-64a93db51149' },
-  ajylyk: { name: 'Ажылык кийимдери',    img: '1564769625905-50e93615e769' },
+  namaz:  { name: 'Намаз үчүн кийимдер', img: '/images/namaz.jpg' },
+  ajylyk: { name: 'Ажылык кийимдери',    img: '/images/ajylyk.jpg' },
   umra:   { name: 'Умра кийимдери',      img: '/images/umra.jpg' },
   casual: { name: 'Күнүмдүк кийимдер',   img: '/images/oversize-dvoyka.jpg' },
   ethno:  { name: 'Этно кийимдер',       img: '/images/ak-kalpak.jpg' },
@@ -15,10 +15,10 @@ export const CATS = {
 };
 
 export const SEASONS = {
-  kysh: { name: 'Кышкы коллекция', img: '1491336477066-31156b5e4f35' },
-  jaz:  { name: 'Жазгы коллекция', img: '1523381210434-271e8be1f52b' },
-  jay:  { name: 'Жайкы коллекция', img: '1521572163474-6864f9cf17ab' },
-  kuz:  { name: 'Күзгү коллекция', img: '1489987707025-afc232f7ea0f' },
+  kysh: { name: 'Кышкы коллекция', img: '/images/dvoyka.jpg' },
+  jaz:  { name: 'Жазгы коллекция', img: '/images/etno-koynok.jpg' },
+  jay:  { name: 'Жайкы коллекция', img: '/images/jaiky-nakidka.jpg' },
+  kuz:  { name: 'Күзгү коллекция', img: '/images/sport-reglan.jpg' },
 };
 
 const SIZES = ['S', 'M', 'L', 'XL', 'XXL'];

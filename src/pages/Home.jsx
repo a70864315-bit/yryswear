@@ -2,9 +2,10 @@ import { Link } from 'react-router-dom';
 import { CATS, PRODUCTS, SEASONS, imgUrl } from '../data/products';
 import ProductCard from '../components/ProductCard';
 import ProductImage from '../components/ProductImage';
-import { Title } from '../components/Extras';
+import { Title, useTitle } from '../components/Extras';
 
 export default function Home() {
+  useTitle('');
   const newProducts = PRODUCTS.filter(p => p.isNew).slice(0, 4);
   const chapans = PRODUCTS.filter(p => p.cat === 'chapan').slice(0, 4);
 
@@ -56,7 +57,7 @@ export default function Home() {
         <div className="cat-grid">
           {Object.keys(SEASONS).map(key => (
             <Link key={key} to={`/catalog?season=${key}`} className="cat-card">
-              <img className="pimg" src={imgUrl(SEASONS[key].img)} alt="" />
+              <img className="pimg" src={imgUrl(SEASONS[key].img)} alt="" loading="lazy" decoding="async" />
               <h3>{SEASONS[key].name}</h3>
             </Link>
           ))}

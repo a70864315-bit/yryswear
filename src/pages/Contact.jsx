@@ -1,5 +1,5 @@
 import { SHOP, waLink } from '../data/shop';
-import { Title } from '../components/Extras';
+import { Title, useTitle } from '../components/Extras';
 
 const FAQ = [
   ['Жеткирүү канча убакыт алат?', 'Ош шаары боюнча — 1 күн, башка шаарларга — 2–4 күн.'],
@@ -9,6 +9,7 @@ const FAQ = [
 ];
 
 export default function Contact() {
+  useTitle('Байланыш');
   return (
     <section className="section page">
       <Title>Биз менен байланышыңыз</Title>

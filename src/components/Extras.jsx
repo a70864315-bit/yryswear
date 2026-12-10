@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { useStore } from '../context/StoreContext';
 import { waLink } from '../data/shop';
 
@@ -16,4 +17,10 @@ export function WhatsAppButton() {
 
 export function Title({ children }) {
   return <h2 className="title">{children}</h2>;
+}
+
+export function useTitle(title) {
+  useEffect(() => {
+    document.title = title ? title + ' — YrysWear' : 'YrysWear — эркектер үчүн сапаттуу кийимдер';
+  }, [title]);
 }

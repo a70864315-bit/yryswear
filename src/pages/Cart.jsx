@@ -4,9 +4,10 @@ import { COLORS, findProduct, fmt } from '../data/products';
 import { waLink } from '../data/shop';
 import { useStore } from '../context/StoreContext';
 import ProductImage from '../components/ProductImage';
-import { Title } from '../components/Extras';
+import { Title, useTitle } from '../components/Extras';
 
 export default function Cart() {
+  useTitle('Корзина');
   const { cart, total, changeQty, removeFromCart, clearCart } = useStore();
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');

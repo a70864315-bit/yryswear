@@ -1,9 +1,10 @@
 import { useSearchParams } from 'react-router-dom';
 import { CATS, PRODUCTS, SEASONS } from '../data/products';
 import ProductCard from '../components/ProductCard';
-import { Title } from '../components/Extras';
+import { Title, useTitle } from '../components/Extras';
 
 export default function Catalog() {
+  useTitle('Каталог');
   const [params, setParams] = useSearchParams();
 
   const q = params.get('q') || '';

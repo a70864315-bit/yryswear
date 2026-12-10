@@ -5,12 +5,13 @@ import { waLink } from '../data/shop';
 import { useStore } from '../context/StoreContext';
 import ProductImage from '../components/ProductImage';
 import ProductCard from '../components/ProductCard';
-import { Title } from '../components/Extras';
+import { Title, useTitle } from '../components/Extras';
 import NotFound from './NotFound';
 
 export default function Product() {
   const { id } = useParams();
   const p = findProduct(id);
+  useTitle(p ? p.name : 'Барак табылган жок');
   if (!p) return <NotFound />;
   return <ProductInfo key={p.id} p={p} />;
 }
