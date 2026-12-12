@@ -30,7 +30,7 @@ export default function Footer() {
           <a href={`tel:${SHOP.phoneLink}`}>{SHOP.phone}</a>
           <a href={waLink()} target="_blank" rel="noreferrer">WhatsApp: {SHOP.whatsappShow}</a>
           <a href={`https://instagram.com/${SHOP.instagram}`} target="_blank" rel="noreferrer">Instagram</a>
-          <a href={`https://t.me/${SHOP.telegram}`} target="_blank" rel="noreferrer">Telegram</a>
+          <a href={`https://t.me/${SHOP.telegram}`} target="_blank" rel="noreferrer">Telegram-бот</a>
         </div>
       </div>
       <p className="copy">© 2026 YrysWear. Бардык укуктар корголгон.</p>

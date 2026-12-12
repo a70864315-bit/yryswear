@@ -17,7 +17,7 @@ export default function Contact() {
         <a className="c-card" href={`tel:${SHOP.phoneLink}`}><b>📞 Телефон</b><span>{SHOP.phone}</span></a>
         <a className="c-card" href={waLink()} target="_blank" rel="noreferrer"><b>💬 WhatsApp</b><span>{SHOP.whatsappShow}</span></a>
         <a className="c-card" href={`https://instagram.com/${SHOP.instagram}`} target="_blank" rel="noreferrer"><b>📷 Instagram</b><span>@{SHOP.instagram}</span></a>
-        <a className="c-card" href={`https://t.me/${SHOP.telegram}`} target="_blank" rel="noreferrer"><b>✈️ Telegram</b><span>@{SHOP.telegram}</span></a>
+        <a className="c-card" href={`https://t.me/${SHOP.telegram}`} target="_blank" rel="noreferrer"><b>🤖 Telegram-бот</b><span>@{SHOP.telegram}</span></a>
         <div className="c-card"><b>📍 Дарек</b><span>{SHOP.address}</span></div>
         <div className="c-card"><b>🕘 Иштөө убактысы</b><span>{SHOP.hours}</span></div>
       </div>
